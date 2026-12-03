@@ -1,4 +1,4 @@
-![proStAMP downstream analysis repository structure](docs/repository_overview.png)
+![proStAMP downstream analysis repository structure](docs/proStAMP-downstream-analysis.png)
 
 # proStAMP downstream analysis
 
